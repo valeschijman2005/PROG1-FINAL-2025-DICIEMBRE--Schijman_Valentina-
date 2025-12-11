@@ -1,0 +1,32 @@
+[
+  {
+    "CodigoPelicula": 2,
+    "TituloPElicula": "Iron man",
+    "Genero": "accion",
+    "AnioEstreno": 0,
+    "Precio": 125.0,
+    "Duracion": 145,
+    "Director": "Avengers",
+    "FechaIncorporacion": "2020-10-15",
+    "FechaEliminacion": null,
+    "MotivoEliminacion": null,
+    "Eliminada": false,
+    "VersionAdicional": false,
+    "Version": null
+  },
+  {
+    "CodigoPelicula": 1,
+    "TituloPElicula": "Thor",
+    "Genero": "accion",
+    "AnioEstreno": 0,
+    "Precio": 125.0,
+    "Duracion": 145,
+    "Director": null,
+    "FechaIncorporacion": "2020-10-15",
+    "FechaEliminacion": "2025-12-11T18:51:06.3794369-03:00",
+    "MotivoEliminacion": "expiracion licencia",
+    "Eliminada": true,
+    "VersionAdicional": false,
+    "Version": null
+  }
+]
