@@ -1,5 +1,5 @@
 # Evaluación - Proyecto Final Programación 1
-## SCHIJMAN, VALENTINA
+## SCHIJMAN, VALENTINA - **APROBADO** (Nota Final: 8) - Promedio: 83.5/100
 
 ### Calificación Detallada
 
@@ -11,7 +11,11 @@
 | 4. API REST y Controladores | 10 | 16 | Ver detalles abajo |
 | 5. Validaciones y Manejo de Errores | 8 | 11 | Ver detalles abajo |
 | 6. Estructura y Calidad del Código | 6 | 8 | Ver detalles abajo |
-| **TOTAL** | **77** | **100** | |
+| **TOTAL PRÁCTICO** | **77** | **100** | |
+| **NOTA TEÓRICA** | **90** | **100** | |
+| **PROMEDIO FINAL** | **83.5** | **100** | Promedio de ambas notas |
+| **NOTA FINAL** | **8** | **10** | Escala 1-10 |
+| **ESTADO** | **APROBADO** | | Ambas partes aprobadas (>60) |
 
 ---
 
